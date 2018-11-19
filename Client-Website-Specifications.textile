@@ -1,5 +1,7 @@
 
 ***
+Business Description
+***
 
 Our organization is the Amalgamated Sports Club of the Brandenburg University of Technology. 
 It is the mother sporting organization to merge the mini sporting clubs in the university namely: football, basketball, tennis, swimming and weight-lifting.
@@ -155,5 +157,5 @@ Title: B-tu Sports Gallery
 Colours: main{aqua} complementary{white}.
 Font: Font-family {Sans serif, Helvetica, Arial, Verdana
 
-Please find attached, a sample layout, XML file, SVG image and some Videos.
+Please find attached, [a sample layout](https://github.com/Moussa-aldali/webdoc/blob/master/Assignment%202a/layout.png), XML file, SVG image and some Videos.
 

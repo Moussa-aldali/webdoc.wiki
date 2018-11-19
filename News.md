@@ -1,0 +1,1 @@
+This page should contain news items

@@ -1,0 +1,1 @@
+This page serves as a museum where site visitors can take a look at trophies and achievements

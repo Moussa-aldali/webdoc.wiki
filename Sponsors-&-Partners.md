@@ -1,0 +1,1 @@
+We want to have sponsors and partners logos displayed and maybe a link to their websites

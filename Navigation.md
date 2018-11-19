@@ -1,6 +1,6 @@
 # [Home](https://github.com/Moussa-aldali/webdoc/wiki)
 # [About](https://github.com/Moussa-aldali/webdoc/wiki/About)
-# News
+# [News](https://github.com/Moussa-aldali/webdoc/wiki/News)
 # Shop
 # Clubs
 # Weight-lifting

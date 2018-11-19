@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Moussa-aldali/webdoc/wiki)
 ### [News](https://github.com/Moussa-aldali/webdoc/wiki/News)
 ### [Shop](https://github.com/Moussa-aldali/webdoc/wiki/Shop)
-### [Clubs]()
+### [Clubs](https://github.com/Moussa-aldali/webdoc/wiki/Clubs)
 ### [Weight-lifting]()
 ### [Season]()
 ### [Fan Zone]()

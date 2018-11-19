@@ -1,1 +1,1 @@
-This page should contain news items
+This page should contain news items. It also shows the latest photos and videos here, and a text describing each new event. 

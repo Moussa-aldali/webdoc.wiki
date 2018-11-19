@@ -157,5 +157,5 @@ Title: B-tu Sports Gallery
 Colours: main{aqua} complementary{white}.
 Font: Font-family {Sans serif, Helvetica, Arial, Verdana
 
-Please find attached, [a sample layout](https://github.com/Moussa-aldali/webdoc/blob/master/Assignment%202a/layout.png), [website diagram](https://github.com/Moussa-aldali/webdoc/blob/master/Assignment%202a/Untitled%20Diagram.png),[xml data](), some Videos.
+Please find attached, [a sample layout](https://github.com/Moussa-aldali/webdoc/blob/master/Assignment%202a/layout.png), [website diagram](https://github.com/Moussa-aldali/webdoc/blob/master/Assignment%202a/Untitled%20Diagram.png),[xml data](https://github.com/Moussa-aldali/webdoc/blob/master/Assignment%202a/xml%20data), some Videos.
 

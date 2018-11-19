@@ -1,5 +1,5 @@
-# This page should have links to five mini clubs that form the Amalgamated B-tu Sports Club
-### [Football Club]()
+This page should have links to five mini clubs that form the Amalgamated B-tu Sports Club
+### [Football Club](https://github.com/Moussa-aldali/webdoc/wiki/B-tu-Football-Club)
 ### [Basketball Club]()
 ### [Tennis Club]()
 ### [Swimming Club]()
